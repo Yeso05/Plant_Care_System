@@ -1,5 +1,5 @@
 # Virtual Plant Care System
-
+Developed and maintained by Yeso
 React app for plant care management with AI disease detection.
 
 ## Setup
