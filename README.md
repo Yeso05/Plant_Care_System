@@ -18,4 +18,3 @@ npm start
   "treatment": ["Remove infected leaves", "Apply fungicide"],
   "prevention": ["Plant resistant varieties", "Proper spacing"]
 }
-```
